@@ -1,0 +1,7 @@
+@font-face {
+    font-family: 'ProximaNovaRegular';
+    src: url('/fonts/ProximaNovaRegular.woff2') format('woff2'),
+         url('/fonts/ProximaNovaRegular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+}

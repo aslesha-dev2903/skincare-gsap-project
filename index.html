@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="fonts.css">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Document</title>
+</head>
+<body>
+<!-- navbar -->
+<div class="bg-cover bg-center h-screen" style="background-image: url('images/bg.png');">
+    <nav class="flex justify-between items-center px-8 py-2 border-b border-black" id="navbar">
+       <img src="images/logo.webp" alt="" class="h-[20px]">
+        <ul class="flex justify-center gap-[30px] items-center text-1sm">
+            <li>Home</li>
+            <li>About</li>
+            <li>Products</li>
+            <li>Contact</li>
+        </ul>
+        <div class="py-2 px-8 rounded-lg bg-white">
+            <button>Sign In</button>
+        </div>
+        
+    </nav>
+
+    <!-- herosection -->
+ <div class="relative flex flex-col justify-center items-center mt-[20px]">
+  
+  <h1 class="text-[220px] font-bold relative z-0" id="heroname">Minimalist</h1>
+
+<img 
+  src="images/m1-removebg-preview.png"
+  id="serumbottle"
+  class="absolute h-[420px] z-10 top-[30px]"
+  style="transform: rotate(25deg);"
+/>
+
+
+
+  <p class="mt-[-40px] text-xl flex justify-center items-center text-center relative z-0" id="pickline">
+    <span>Your skincare routine</span>
+    <span class="pr-[50px]">it’s doing amazing things Your skincare</span>
+  </p>
+
+</div>
+ <!-- 2 cards -->
+  <div class="flex justify-between items-center mt-[100px] px-8">
+    <!-- card1 -->
+     <div class="w-[340px] " id="card1">
+        <p> saepe dolorum cum recusandae rem accusantium quisquam sed vel, delectus cupiditate deserunt itaque odio architecto provident, excepturi totam ullam repellendus, reiciendis minus explicabo! Quos!
+        </p>
+        <button class="h-[40px] rounded-2xl w-[120px] mt-4 bg-black text-white">Shop Now</button>
+     </div>
+<!-- card2 -->
+<div id="card2">
+  <div class="w-[370px] rounded-xl 
+h-[180px]
+            bg-[#3a3a3a]/70 
+            backdrop-blur-md 
+            border border-white/10 
+             shadow-lg shadow-black/30">
+        <h1 class="text-center text-white font-bold text-[25px] ">Glow Naturally</h1>
+        <p class="text-center  text-white mt-2  ">Lorem ipsum dolor sit amet consectetur adipisicing elit. Officiis, debitis a, quibusdam hic sit ea natus earum iusto, illo exercitationem quidem soluta.</p>
+     <div class="flex justify-center items-center">
+           <button class="h-[40px] text-center  rounded-2xl w-[130px] mt-4 bg-white text-black">Shop Now</button>
+     </div>
+     </div>
+</div>
+  </div>
+
+<!-- products -->
+<div class="bg-black flex flex-col items-center py-10 " id="productpage">
+
+  <h1 class="text-white text-4xl mt-[20px] font-bold ">
+    Our Products
+  </h1>
+
+  <!-- grid -->
+<div class="grid grid-cols-3 gap-[80px] mt-[50px]">
+
+  <!-- product 1 -->
+  <div class="flex flex-col items-center gap-3">
+    <div class="h-[200px] w-[200px] bg-white rounded-xl flex justify-center items-center">
+      <img src="images/m2.png" class="h-[190px] w-[150px]">
+    </div>
+    <p class="text-white font-medium">Glow Repair Serum</p>
+  </div>
+
+  <!-- product 2 -->
+  <div class="flex flex-col items-center gap-3">
+    <div class="h-[200px] w-[200px] bg-white rounded-xl flex justify-center items-center">
+      <!-- <img src="images/m3.png" class="h-[190px] w-[150px]"> -->
+    </div>
+    <p class="text-white font-medium">Hydra Boost Cream</p>
+  </div>
+
+  <!-- product 3 -->
+  <div class="flex flex-col items-center gap-3">
+    <div class="h-[200px] w-[200px] bg-white rounded-xl flex justify-center items-center">
+      <img src="images/m4.png" class="h-[190px] w-[150px]">
+    </div>
+    <p class="text-white font-medium">Radiance Drop Serum</p>
+  </div>
+
+  <!-- product 4 -->
+  <div class="flex flex-col items-center gap-3">
+    <div class="h-[200px] w-[200px] bg-white rounded-xl flex justify-center items-center">
+      <img src="images/m3.png" class="h-[190px] w-[150px]">
+    </div>
+    <p class="text-white font-medium">Pure Skin Elixir</p>
+  </div>
+
+  <!-- product 5 -->
+  <div class="flex flex-col items-center gap-3">
+    <div class="h-[200px] w-[200px] bg-white rounded-xl flex justify-center items-center">
+      <img src="images/m6.png" class="h-[190px] w-[150px]" id="bottle5">
+    </div>
+    <p class="text-white font-medium">Calm & Clear Gel</p>
+  </div>
+
+  <!-- product 6 -->
+  <div class="flex flex-col items-center gap-3 ">
+    <div class="h-[200px] w-[200px] bg-white rounded-xl flex justify-center items-center">
+      <img src="images/m2.png" class="h-[190px] w-[150px]">
+    </div>
+    <p class="text-white font-medium">Overnight Glow Oil</p>
+  </div>
+
+</div>
+
+</div>
+
+<!-- circle -->
+<div class=" bg-black px-4  pt-[70px] " id="circle">
+    <div class="bg-white h-[500px] flex justify-between items-center  " style="border-top-left-radius: 20% 40%; border-top-right-radius: 20% 40%;">
+<!-- rightside -->
+ <div class="pl-[80px] mt-[30px]">
+    <h1 class="text-6xl font-bold">You glow, I’m sold.</h1>
+    <p class="text-lg w-[700px] mt-8">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Eum voluptas obcaecati maxime aut ea, consequatur iste error esse! Tempore asperiores quibusdam voluptas.Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quas nulla, sunt voluptate beatae tempore magni minima a alias commodi enim itaque consectetur.
+
+    </p>
+   <div class="flex justify-start mt-8 items-center gap-4">
+     <button class="py-2 mt-4  px-6 bg-black text-white">Shop Now</button>
+      <button class="py-2 mt-4  px-6 bg-black text-white">Shop Now</button>
+       <button class="py-2 mt-4  px-6 bg-black text-white">Shop Now</button>
+   </div>
+ </div>
+
+ <!-- leftside -->
+  <div class="pr-[80px] h-[500px] ">
+    <img src="images/serum.png" alt="" class="h-[450px]"   style="transform: rotate(-8deg);">
+  </div>
+</div>
+
+</div>
+
+</div>
+
+    <script src="https://unpkg.com/gsap@3/dist/gsap.min.js"></script>
+<script src="https://unpkg.com/gsap@3/dist/ScrollTrigger.min.js"></script>
+
+    <script src="script.js"></script>
+</body>
+</html>
